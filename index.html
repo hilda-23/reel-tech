@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Reel Tech - Professional IT services in Nairobi">
+  <title>Reel Tech - IT Solutions Nairobi</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <i class="fas fa-r"></i> Reel Tech
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#services">SERVICES</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#portfolio">PORTFOLIO</a></li>
+        <li><a href="#testimonials">TESTIMONIALS</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+      <div class="search-container">
+        <input type="text" placeholder="search..." aria-label="Search website" />
+        <button class="search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+      </div>
+      <div class="mobile-menu-btn">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="welcome-section">
+      <div class="hero-content">
+        <h1>Empowering Your <span class="highlight">Digital Future</span></h1>
+        <p>Professional IT solutions tailored for businesses in Nairobi and beyond</p>
+        <div class="hero-buttons">
+          <a href="#services" class="btn primary-btn">Our Services</a>
+          <a href="#contact" class="btn secondary-btn">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1622675363311-3e1904dc1885?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="IT solutions illustration" loading="lazy">
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+      <h2 class="section-title">Our Services</h2>
+      <p class="section-subtitle">Comprehensive IT solutions for your business needs</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+          <h3>Web Development</h3>
+          <p>Custom websites and web applications tailored to your business requirements.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3>Mobile App Development</h3>
+          <p>iOS and Android applications to expand your business reach.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-network-wired"></i>
+          </div>
+          <h3>IT Consulting</h3>
+          <p>Expert advice to optimize your IT infrastructure and strategy.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3>Cyber Security</h3>
+          <p>Protect your business from digital threats and vulnerabilities.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-cloud"></i>
+          </div>
+          <h3>Cloud Solutions</h3>
+          <p>Migrate and optimize your business in the cloud.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-headset"></i>
+          </div>
+          <h3>IT Support</h3>
+          <p>24/7 technical support for your business operations.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="about-content">
+        <h2 class="section-title">About Reel Tech</h2>
+        <p>Founded in 2023 by Raymond, Reel Tech has quickly established itself as a trusted provider of IT solutions in Nairobi. Our team of certified professionals is dedicated to delivering exceptional service and innovative solutions.</p>
+        <div class="about-features">
+          <div class="feature">
+            <i class="fas fa-certificate"></i>
+            <h4>Certified Professionals</h4>
+          </div>
+          <div class="feature">
+            <i class="fas fa-lightbulb"></i>
+            <h4>Innovative Solutions</h4>
+          </div>
+          <div class="feature">
+            <i class="fas fa-handshake"></i>
+            <h4>Client-Focused</h4>
+          </div>
+        </div>
+        <button class="btn primary-btn" onclick="window.location.href='learnmore.html'">Learn More</button>
+      </div>
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80" alt="Reel Tech team" loading="lazy">
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio-section">
+      <h2 class="section-title">Our Portfolio</h2>
+      <p class="section-subtitle">Some of our recent projects</p>
+      <div class="portfolio-grid">
+        <div class="portfolio-item">
+          <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="E-commerce website" loading="lazy">
+          <div class="portfolio-overlay">
+            <h3>Nairobi Shop</h3>
+            <p>E-commerce platform</p>
+          </div>
+        </div>
+        <div class="portfolio-item">
+          <img src="health tracker app.png">
+          <div class="portfolio-overlay">
+            <h3>Health Tracker App</h3>
+            <p>iOS & Android</p>
+          </div>
+        </div>
+        <div class="portfolio-item">
+          <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80" alt="Business website" loading="lazy">
+          <div class="portfolio-overlay">
+            <h3>Business Portal</h3>
+            <p>Corporate website</p>
+          </div>
+        </div>
+      </div>
+      <button class="btn secondary-btn">View All Projects</button>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+      <div class="stat-box">
+        <h3 data-count="35">0</h3>
+        <p>Happy Clients</p>
+      </div>
+      <div class="stat-box">
+        <h3 data-count="75">0</h3>
+        <p>Projects Completed</p>
+      </div>
+      <div class="stat-box">
+        <h3 data-count="99">0</h3>
+        <p>Client Satisfaction</p>
+      </div>
+      <div class="stat-box">
+        <h3 data-count="1">0</h3>
+        <p>Years Experience</p>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+      <h2 class="section-title">Client Testimonials</h2>
+      <p class="section-subtitle">What our clients say about us</p>
+      <div class="testimonial-slider">
+        <div class="testimonial active">
+          <div class="client-info">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Paul William" loading="lazy">
+            <h3>Paul William</h3>
+            <p>CEO, Nairobi Enterprises</p>
+          </div>
+          <div class="testimonial-content">
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>"Reel Tech transformed our online presence with a stunning website that perfectly represents our brand. Their team was professional, responsive, and delivered beyond our expectations."</p>
+          </div>
+        </div>
+        <div class="testimonial">
+          <div class="client-info">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Jane Lose" loading="lazy">
+            <h3>Jane Lose</h3>
+            <p>Marketing Director</p>
+          </div>
+          <div class="testimonial-content">
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>"The mobile app developed by Reel Tech has significantly improved our customer engagement. Their attention to detail and understanding of our business needs was impressive."</p>
+          </div>
+        </div>
+        <div class="testimonial">
+          <div class="client-info">
+            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Johnson Mark" loading="lazy">
+            <h3>Johnson Mark</h3>
+            <p>IT Manager</p>
+          </div>
+          <div class="testimonial-content">
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>"Reel Tech's cybersecurity solutions have given us peace of mind. Their team identified vulnerabilities we didn't even know existed and implemented robust protections."</p>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-prev" aria-label="Previous testimonial"><i class="fas fa-chevron-left"></i></button>
+          <button class="slider-next" aria-label="Next testimonial"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="section-subtitle">We'd love to hear from you</p>
+      <div class="contact-container">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h3>Phone</h3>
+              <p>+254 700 000 000</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h3>Email</h3>
+              <p>info@reeltech.co.ke</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h3>Location</h3>
+              <p>Nairobi, Kenya</p>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn primary-btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Reel Tech</h3>
+        <p>Empowering your digital transformation with innovative IT solutions in Nairobi.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#">Web Development</a></li>
+          <li><a href="#">Mobile Apps</a></li>
+          <li><a href="#">IT Consulting</a></li>
+          <li><a href="#">Cyber Security</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Newsletter</h3>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your Email" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2023 Reel Tech. All Rights Reserved.</p>
+    </div>
+    <a href="#home" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
